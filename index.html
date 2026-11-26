@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Minería en Catamarca: ¿Sí o No? | Presentación Escolar</title>
+    <!-- Tipografía Sans-Serif Moderna: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+
+    <!-- ==========================================================================
+         1. HEADER / BARRA SUPERIOR (CSS GRID 1fr auto 1fr)
+         ========================================================================== -->
+    <header class="site-header">
+        <div class="header-container">
+            <!-- Columna Izquierda: Menú con enlaces ancla solicitados -->
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio">INICIO</a></li>
+                    <li><a href="#causas">CAUSAS</a></li>
+                    <li><a href="#consecuencias">CONSECUENCIAS</a></li>
+                    <li><a href="#ejemplos">EJEMPLOS</a></li>
+                    <li><a href="#debate">DEBATE</a></li>
+                    <li><a href="#opinion">OPINIÓN</a></li>
+                </ul>
+            </nav>
+
+            <!-- Columna Centro: Título con rectángulo de borde negro grueso -->
+            <div class="header-brand">
+                <div class="header-title-box">
+                    MINERÍA EN CATAMARCA
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Localización territorial minimalista -->
+            <div class="header-location">
+                <span class="location-tag">CATAMARCA • ARGENTINA</span>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ==========================================================================
+         2. HERO / BANNER PRINCIPAL (1000px × 350px)
+         NOTA: Las imágenes están referenciadas en "img/". Si decides moverlas a la
+         raíz junto a index.html, solo quita "img/" de cada ruta (ej. src="paisaje.jpg").
+         ========================================================================== -->
+    <section class="hero-section">
+        <div class="hero-banner-wrapper">
+            <!-- Imagen panorámica de Catamarca -->
+            <img src="img/paisaje.jpg" alt="Paisaje de la cordillera y puna catamarqueña">
+
+            <!-- Caja superpuesta en el borde inferior -->
+            <div class="hero-badge-container">
+                <div class="hero-badge">
+                    LA MINERÍA EN CATAMARCA: ¿SÍ O NO?
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         3. TÍTULO DE SECCIÓN CENTRAL
+         ========================================================================== -->
+    <div class="section-headline">
+        <h2>INFORME DE PRESENTACIÓN</h2>
+    </div>
+
+
+    <!-- ==========================================================================
+         4. LAS 6 TARJETAS HORIZONTALES (900px ancho, foto 45% izq / texto 55% der)
+         ========================================================================== -->
+    <main class="cards-feed">
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 1: INTRODUCCIÓN | SECCIÓN 01
+             Imagen: img/mineria.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="introduccion">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/mineria.jpeg" alt="Actividad minera en Catamarca">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">INTRODUCCIÓN</span>
+                    </div>
+                    <h3 class="card-title">¿Qué es y qué recursos tiene Catamarca?</h3>
+                    <p class="article-paragraph">
+                        La minería es una actividad económica primaria dedicada a la prospección, extracción y procesamiento de minerales acumulados en la corteza terrestre. A lo largo de la historia de la provincia de Catamarca, gracias a su particular geografía cordillerana y volcánica, esta actividad ha constituido una de las industrias productivas más destacadas y debatidas.
+                    </p>
+                    <p class="article-paragraph">
+                        La provincia posee una notable abundancia de yacimientos metalíferos y no metalíferos, entre los que sobresalen el <strong>cobre, oro, litio, plata y rodocrosita</strong>. Estos valiosos recursos se concentran geográficamente en departamentos como <strong>Andalgalá, Belén, Antofagasta de la Sierra y Tinogasta</strong>, convirtiendo al territorio catamarqueño en un nodo minero estratégico para el país y el mercado global.
+                    </p>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Marco General</span>
+                    <span class="section-number">SECCIÓN 01</span>
+                </footer>
+            </div>
+        </article>
+
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 2: FACTORES | SECCIÓN 02
+             Imagen: img/mineros.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="causas">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/mineros.jpeg" alt="Trabajadores mineros en faena">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">FACTORES</span>
+                    </div>
+                    <h3 class="card-title">Causas de la actividad minera</h3>
+                    <ul class="content-list">
+                        <li>
+                            <span><strong>Riqueza natural:</strong> Privilegiada concentración geológica de minerales de alto valor en la cordillera y puna catamarqueña.</span>
+                        </li>
+                        <li>
+                            <span><strong>Demanda mundial:</strong> Exponencial consumo internacional de litio y cobre para tecnologías limpias y electromovilidad.</span>
+                        </li>
+                        <li>
+                            <span><strong>Desarrollo económico:</strong> Necesidad del Estado de generar regalías, divisas y recaudación impositiva provincial.</span>
+                        </li>
+                        <li>
+                            <span><strong>Empleo:</strong> Creación de puestos de trabajo directos e indirectos en zonas remotas con pocas alternativas productivas.</span>
+                        </li>
+                        <li>
+                            <span><strong>Inversiones:</strong> Atracción de capitales a gran escala para instalar plantas, equipamiento y redes logísticas.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Motores de Impulso</span>
+                    <span class="section-number">SECCIÓN 02</span>
+                </footer>
+            </div>
+        </article>
+
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 3: IMPACTO ECONÓMICO | SECCIÓN 03
+             Imagen: img/mineras.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="consecuencias">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/mineras.jpeg" alt="Desarrollo e infraestructura minera">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">IMPACTO ECONÓMICO</span>
+                    </div>
+                    <h3 class="card-title">Consecuencias positivas</h3>
+                    <ul class="content-list">
+                        <li>
+                            <span><strong>Puestos de trabajo:</strong> Generación de empleo registrado, capacitaciones especializadas y salarios competitivos para pobladores locales.</span>
+                        </li>
+                        <li>
+                            <span><strong>Ingresos económicos y regalías:</strong> Fondos directos transferidos a la provincia para el financiamiento de servicios y obras públicas.</span>
+                        </li>
+                        <li>
+                            <span><strong>Rutas e infraestructura:</strong> Pavimentación y mantenimiento de caminos cordilleranos, tendidos eléctricos y conectividad.</span>
+                        </li>
+                        <li>
+                            <span><strong>Comercio y servicios:</strong> Multiplicación de la actividad en talleres, transporte, hotelería, logística y gastronomía regional.</span>
+                        </li>
+                        <li>
+                            <span><strong>Inversiones y desarrollo local:</strong> Ejecución de programas de responsabilidad social, becas estudiantiles y apoyo a escuelas técnicas.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Aportes Productivos</span>
+                    <span class="section-number">SECCIÓN 03</span>
+                </footer>
+            </div>
+        </article>
+
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 4: IMPACTO AMBIENTAL | SECCIÓN 04
+             Imagen: img/camo minero cata.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="impacto-ambiental">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/camo minero cata.jpeg" alt="Camión minero en Catamarca">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">IMPACTO AMBIENTAL</span>
+                    </div>
+                    <h3 class="card-title">Consecuencias negativas</h3>
+                    <ul class="content-list">
+                        <li>
+                            <span><strong>Contaminación de agua, suelo y aire:</strong> Riesgo permanente de filtraciones en diques de colas, polvillo en suspensión y químicos residuales.</span>
+                        </li>
+                        <li>
+                            <span><strong>Afectación a animales y vegetación:</strong> Pérdida de biodiversidad y degradación del hábitat de especies autóctonas de alta montaña.</span>
+                        </li>
+                        <li>
+                            <span><strong>Consumo de agua en zonas áridas:</strong> Uso masivo del recurso hídrico dulce en ecosistemas puneños donde el agua es crítica y escasa.</span>
+                        </li>
+                        <li>
+                            <span><strong>Modificación de paisajes naturales:</strong> Transformación irreversible de la geografía por excavaciones a cielo abierto y escombreras.</span>
+                        </li>
+                        <li>
+                            <span><strong>Conflictos con comunidades:</strong> Descontento social y movilizaciones vecinales por la defensa del territorio y la autodeterminación.</span>
+                        </li>
+                        <li>
+                            <span><strong>Perjuicio agrícola y ganadero:</strong> Competencia por el agua y recelo de productores nogaleros, viñateros y criadores tradicionales.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Riesgos y Desafíos</span>
+                    <span class="section-number">SECCIÓN 04</span>
+                </footer>
+            </div>
+        </article>
+
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 5: YACIMIENTOS | SECCIÓN 05
+             Imagen: img/mineria.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="ejemplos">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/mineria.jpeg" alt="Yacimientos mineros de Catamarca">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">YACIMIENTOS</span>
+                    </div>
+                    <h3 class="card-title">Ejemplos de minería en Catamarca</h3>
+                    
+                    <div class="sub-blocks-group">
+                        <!-- Sub-bloque 1: Bajo de la Alumbrera -->
+                        <div class="sub-block">
+                            <h4>Bajo de la Alumbrera (Belén • 1997-2018)</h4>
+                            <p>Fue el primer gran yacimiento a cielo abierto del país para la extracción de cobre, oro y molibdeno. Operó durante más de dos décadas y actualmente se encuentra en fase de monitoreo ambiental y cierre, sentando precedentes clave para el proyecto integrado MARA.</p>
+                        </div>
+
+                        <!-- Sub-bloque 2: Salar del Hombre Muerto -->
+                        <div class="sub-block">
+                            <h4>Salar del Hombre Muerto (Antofagasta de la Sierra)</h4>
+                            <p>Ubicado en plena puna a más de 4.000 m.s.n.m., constituye uno de los polos de litio más relevantes del planeta (Proyecto Fénix). Produce carbonato y cloruro de litio destinados a la industria global de baterías recargables y vehículos sustentables.</p>
+                        </div>
+
+                        <!-- Sub-bloque 3: Mina Capillitas -->
+                        <div class="sub-block">
+                            <h4>Mina Capillitas (Andalgalá)</h4>
+                            <p>Yacimiento histórico subterráneo célebre a nivel internacional por ser la principal fuente de Rodocrosita ("Rosa del Inca"), la piedra nacional argentina, cuya extracción artesanal nutre la joyería y orfebrería tradicional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Casos Emblemáticos</span>
+                    <span class="section-number">SECCIÓN 05</span>
+                </footer>
+            </div>
+        </article>
+
+
+        <!-- ----------------------------------------------------------------------
+             TARJETA 6: POSTURAS Y CIERRE | SECCIÓN 06
+             Imagen: img/mineras.jpeg
+             ---------------------------------------------------------------------- -->
+        <article class="content-card" id="debate">
+            <!-- Columna Izquierda: Imagen (45%) -->
+            <div class="card-image-col">
+                <img src="img/mineras.jpeg" alt="Debate minero y comunidad">
+            </div>
+
+            <!-- Columna Derecha: Texto y Contenido (55%) -->
+            <div class="card-content-col">
+                <div class="card-body">
+                    <div class="card-header-meta">
+                        <span class="card-tag">POSTURAS Y CIERRE</span>
+                    </div>
+                    <h3 class="card-title">¿Por qué existe el debate sobre la minería?</h3>
+
+                    <!-- Cuadrícula de Posturas -->
+                    <div class="debate-grid">
+                        <div class="debate-box">
+                            <h4>A Favor</h4>
+                            <p>Sostiene que la minería genera empleo formal, atrae divisas e impulsa obras esenciales en la provincia bajo estrictos protocolos tecnológicos internacionales.</p>
+                        </div>
+                        <div class="debate-box">
+                            <h4>En Contra</h4>
+                            <p>Advierte sobre la escasez del agua, el peligro de derrames químicos irreversibles y un modelo extractivo transitorio que deja pasivos ambientales permanentes.</p>
+                        </div>
+                    </div>
+
+                    <!-- Casos de tensión en Catamarca -->
+                    <p class="conflict-note">
+                        <strong>Tensiones territoriales:</strong> Casos como la resistencia vecinal en <em>Andalgalá</em> frente a los proyectos Agua Rica / MARA, y los reclamos en el <em>Salar del Hombre Muerto</em> por el uso hídrico del río Trapiche y vegas de altura, reflejan la complejidad de la licencia social.
+                    </p>
+
+                    <!-- Conclusión Escolar Destacada -->
+                    <div class="highlight-conclusion">
+                        <h4>Conclusión del Informe</h4>
+                        <p>
+                            El dilema no se agota en una postura tajante. El camino exige un <strong>control riguroso e independiente del Estado</strong>, estudios de impacto ambiental auditados con acceso público, y una genuina participación ciudadana que garantice un <strong>equilibrio innegociable entre el progreso económico y la preservación ecológica</strong> para las generaciones futuras.
+                        </p>
+                    </div>
+                </div>
+
+                <footer class="card-footer">
+                    <span>Balance Crítico</span>
+                    <span class="section-number">SECCIÓN 06</span>
+                </footer>
+            </div>
+        </article>
+
+    </main>
+
+
+    <!-- ==========================================================================
+         5. FORMULARIO FINAL DE OPINIÓN / CONTACTO
+         ========================================================================== -->
+    <section class="opinion-section" id="opinion">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h3>DEJA TU POSTURA SOBRE EL DEBATE</h3>
+                <p>Participa en nuestra encuesta escolar dejando tu punto de vista fundamentado</p>
+            </div>
+
+            <form class="opinion-form" id="survey-form">
+                <!-- Fila 1: Nombre y Curso / Institución -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="institucion">Curso / Institución</label>
+                        <input type="text" id="institucion" name="institucion" placeholder="Ej. 4to Año - Colegio Nacional" required>
+                    </div>
+                </div>
+
+                <!-- Fila 2: Selección de Postura -->
+                <div class="form-group">
+                    <label for="postura">Tu Postura</label>
+                    <select id="postura" name="postura" required>
+                        <option value="" disabled selected>-- Selecciona una opción --</option>
+                        <option value="favor">A favor</option>
+                        <option value="contra">En contra</option>
+                        <option value="intermedia">Postura intermedia / Con control estatal</option>
+                    </select>
+                </div>
+
+                <!-- Fila 3: Argumento o Comentario -->
+                <div class="form-group">
+                    <label for="comentario">Comentario o Argumento</label>
+                    <textarea id="comentario" name="comentario" placeholder="Escribe aquí las razones de tu postura..." required></textarea>
+                </div>
+
+                <!-- Botón de Envío -->
+                <button type="submit" class="btn-submit">ENVIAR RESPUESTA</button>
+            </form>
+
+            <!-- Contenedor del Mensaje de Confirmación en Pantalla -->
+            <div class="form-success-message" id="success-message">
+                <h4>¡RESPUESTA REGISTRADA CON ÉXITO!</h4>
+                <p>Gracias por participar en el debate escolar. Tu opinión fundamentada ha sido guardada para el análisis del informe.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página final -->
+    <footer class="site-footer">
+        <p>Presentación Escolar • Proyecto de Investigación Geográfica y Social • Catamarca</p>
+    </footer>
+
+    <!-- Script básico para registrar el envío y mostrar confirmación en pantalla -->
+    <script>
+        document.getElementById('survey-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var successBox = document.getElementById('success-message');
+            this.style.display = 'none';
+            successBox.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
